@@ -1,0 +1,31 @@
+# CMake & Ninja build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.ninja
+.ninja_*
+
+# Compiled STM32 binaries & object files
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.su
+*.cyclo
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.settings/
+.cproject
+.project
+.mxproject
+*.bak
+.DS_Store
+Thumbs.db

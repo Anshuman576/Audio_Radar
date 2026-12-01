@@ -1,7 +1,0 @@
-D:/STM32_PR/Audio_radar/Core/Src/main.c:95:6:mean_finder	24	static
-D:/STM32_PR/Audio_radar/Core/Src/main.c:119:6:TOAD	16	static
-D:/STM32_PR/Audio_radar/Core/Src/main.c:142:6:TOAD_arm	40	static
-D:/STM32_PR/Audio_radar/Core/Src/main.c:218:6:clock_setup	8	static
-D:/STM32_PR/Audio_radar/Core/Src/main.c:257:6:peripheral_setup	16	static
-D:/STM32_PR/Audio_radar/Core/Src/main.c:50:5:main	40	static
-D:/STM32_PR/Audio_radar/Core/Src/main.c:364:6:Error_Handler	0	static
